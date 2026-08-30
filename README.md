@@ -1,3 +1,17 @@
+# My work is done....
+
+HSDAOH integration and initial CX Card support are now fully supported upstream by the team and maintained here: https://github.com/harrypm/MISRC/tree/misrc_gui_dev
+
+A big thanks to Stefan & Harry, and everyone else who helped shape VHS-Decode, its capabilities and vision, from its beginnings as a command-line tool for analogue tape through to the GUI, tools and hardware that have grown around it.
+
+All without commercial gain, and with a genuine focus on open-source community work.
+
+**Their contribution to video preservation is significant and deserves recognition.**
+
+
+
+
+
 # MISRC - Multi Input Simultaneous Raw RF Capture
 
 **What is new in this fork:**
